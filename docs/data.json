@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:12:10.098164+00:00",
+  "generated_at": "2026-12-20T23:18:12.401676+00:00",
   "params": {
     "normalize_hours": 4,
     "threshold_pct": 0.25,
@@ -9,7 +9,7 @@
     "min_spot_vol_usdt": 1000000,
     "min_pct_positive": 0.6
   },
-  "count_total": 1430,
+  "count_total": 1459,
   "count_opportunities": 0,
   "rows": []
 }
